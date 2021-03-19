@@ -63,4 +63,6 @@ altsans = "xft:mplus Nerd Font:style=Medium:size=" ++ fontsize
 ```
 
 
-These variables are all required. Following this edit `app/Theme/ChosenTheme.hs` and edit the import line to match the name of your theme. This is the only change required. 
+These variables are all required. Following this edit `app/Theme/ChosenTheme.hs` and edit the import line to match the name of your theme. This is the only change required in the haskell source.
+
+You will also need to add the theme to the build script (for now) by adding it into the list within the themeCompile function. 
