@@ -36,15 +36,15 @@ base03 = "#232530"  -- bright black
 base04 = "#6a6a6a"  -- dark white
 base05 = "#f9cec3"  -- white
 base06 = "#f9cbbe"  -- bright white
-base07 = "#fadad1"  -- teal
-base08 = "#fdf0ed"  -- cyan
-base09 = "#21bfc2"  -- blue
-base10 = "#25b2bc"  -- dark blue
-base11 = "#e95678"  -- red
-base12 = "#f09383"  -- orange
-base13 = "#fab795"  -- yellow
-base14 = "#09f7a0"  -- green
-base15 = "#b877db"  -- violet
+base07 = "#fadad1"  -- 
+base08 = "#fdf0ed"  -- 
+base09 = "#21bfc2"  -- 
+base10 = "#25b2bc"  --
+base11 = "#e95678"  -- 
+base12 = "#f09383"  -- 
+base13 = "#fab795"  -- 
+base14 = "#09f7a0"  -- 
+base15 = "#b877db"  -- 
 
 fontsize :: String
 fontsize = "12"
