@@ -79,4 +79,21 @@ altsans = "xft:mplus Nerd Font:style=Medium:size=" ++ fontsize
 
 These variables are all required. Following this edit `app/Theme/ChosenTheme.hs` and edit the import line to match the name of your theme. This is the only change required in the haskell source.
 
-You will also need to add the theme to the build script (for now) by adding it into the list within the themeCompile function. 
+You will also need to add the theme to the build script (for now) by adding it into the list within the themeCompile function. For example, you could change the stanza
+
+```sh
+themeCompile () {
+  theme=("${(@)theme:#-t}")
+  echo "  Setting new theme: $theme[@]"
+
+  case $theme[@] in
+    horizon | yourtheme )
+      setTheme $theme[@];;
+    *)
+      echo "   You have incorrectly specified a theme, please see the help"
+      ;;
+  esac
+}
+```
+
+which will only allow builds to specify either the horizon theme or "yourtheme".
