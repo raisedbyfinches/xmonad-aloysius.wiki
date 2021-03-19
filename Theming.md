@@ -2,6 +2,20 @@ XMonad-Aloysius includes a means by which you can specify which theme you want
 through the build script. Please note that specifying the theme automatically
 produces a build call so you **do not need both** `-b` and `-t [themename]`.
 
+
+Please note that the theming mechanisms currently sit across three or so
+different repositories and it is not yet integrated. There's some manual labour
+to co-ordinate the theming of XMonad with the themes of your other applications 
+(e.g. firefox, gtk apps).
+
+
+The default theme is *horizon*.
+
+| Horizon                                        |
+|------------------------------------------------|
+| ![Screenshot](https://i.imgur.com/tWquwTj.png) |
+
+
 To switch all of your xmonad features (dmenu, dzen, containers etc.) to your
 choice of theme then its as easy as
 
